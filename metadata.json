@@ -1,0 +1,6 @@
+{
+  "name": "Sunand Hospital",
+  "description": "Care That Puts You First. Patient-focused healthcare platform, specialist directory, medical services, and appointment management system for Sunand Hospital.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
